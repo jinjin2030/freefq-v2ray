@@ -2,7 +2,7 @@
 # 文章: 免费v2ray账号分享2026年11月29日
 # 文章链接: https://freefq.com/v2ray/2026/11/28/v2ray.html
 # 节点文件: https://www.freefq.com/d/file/v2ray/20261128/16d1da125b440055a893e442ccc960b4.htm
-# 抓取时间: 2026-12-05 10:16:55 (UTC+8)
+# 抓取时间: 2026-12-05 11:02:13 (UTC+8)
 # 节点数量: 166
 
 ss://YWVzLTEyOC1nY206QndscWg3R2NGQg==@jpa.123069.xyz:53758#%F0%9F%87%AF%F0%9F%87%B5JP-168.138.205.100-0242
